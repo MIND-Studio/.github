@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Mind specification
+    url: https://github.com/MIND-Studio/mind-specification
+    about: Protocol questions — pod layout, services manifest, the Mind economy.
+  - name: 🌐 See it running
+    url: https://mindpods.org
+    about: The live fleet of pod-native apps.

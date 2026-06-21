@@ -1,0 +1,26 @@
+name: ✨ Feature request
+description: Propose a change or new capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: User-facing outcome
+      description: What should a person (or agent) be able to do that they can't today?
+      placeholder: As a …, I want … so that …
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / motivation
+      description: Why now? Link any PRD, spec, or related issues.
+    validations:
+      required: false
+  - type: textarea
+    id: approach
+    attributes:
+      label: Sketch of an approach
+      description: Optional — how you imagine building it, or constraints to respect.
+    validations:
+      required: false

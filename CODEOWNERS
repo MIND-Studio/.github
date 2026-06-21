@@ -1,0 +1,6 @@
+# Default code owners for MIND-Studio repos.
+# CODEOWNERS placed in the org .github repo applies to repos that don't ship their own.
+# Owners are auto-requested for review on matching PRs.
+#
+# TODO: add your colleague's GitHub handle alongside @rep0x, e.g.  * @rep0x @their-handle
+* @rep0x
